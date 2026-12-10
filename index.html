@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="assets/img/logo_ideal.png" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/style.css">
     <title>Ideal cestas personalizadas</title>
 </head>
 <body>
@@ -10,110 +12,112 @@
         <nav>
             <h1>Cestas de natal</h1>
             <ul>
-                <li><a href="">Início</a></li>
-                <li><a href="">Cestas</a></li>
-                <li><a href="">Contatos</a></li>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#cestas">Cestas</a></li>
+                <li><a href="#contatos">Contatos</a></li>
             </ul>
         </nav>
-        <section>
+        <section id="inicio">
             <article>
-                <span>NATAL É TEMPO DE PRESENTEAR</span>
-                <h2>O presente de Natal ideal, já montado e embalado para você</h2>
+                <span class="etiqueta">NATAL É TEMPO DE PRESENTEAR</span>
+                <h2>O presente de <span class="red_mark">Natal ideal</span>, já montado e embalado para você</h2>
                 <p>Evite a correria de fim de ano. Cestas recheadas com itens tradicionais de Natal, prontas para surpreender amigos e familiares.</p>
-                <a href="">Conhecer as cestas</a>
+                <a href="#cestas" class="btn_vermelho">Conhecer as cestas</a>
             </article>
-            <figure>
-                <img src="" alt="">
-                <legend>Prontas para surpreender.</legend>
-            </figure>
+            <article id="banner_container">
+                <figure id="hero_banner_figure">
+                    <img src="assets/img/logo_ideal 1.png" alt="" width="375px" height="375px" style="border-radius: 50%; object-fit: cover;">
+                    <legend>Prontas para surpreender.</legend>
+                </figure>
+            </article>
         </section>
     </header>
     <main>
-        <section>
-            <span>PARA PRESENTEAR</span>
+        <section id="cestas">
+            <span class="etiqueta">PARA PRESENTEAR</span>
             <h2>Escolha sua cesta</h2>
             <p>Conheça os dois tamanhos e veja o que vem em cada cesta.</p>
-            <article>
-                <ul>
-                    <li>
-                        <figure>
-                            <img src="" alt="">
+            <!-- <article> -->
+                <ul id="lista_cestas">
+                    <li class="cesta_container">
+                        <figure class="figure_cesta">
+                            <img src="assets/img/cesta-pequena.png" alt="" width="100px">
                         </figure>
-                        <div>
+                        <div class="infos_cesta">
                             <div>
                                 <h3>Cesta pequena</h3>
-                                <span>R$ 80,00</span>
+                                <span class="preco_cesta">R$ 80,00</span>
                             </div>
-                            <button>Mostrar itens</button>
+                            <button class="btn_transparente">Mostrar itens</button>
                         </div>
                     </li>
-                    <li>
-                        <figure>
-                            <img src="" alt="">
+                    <li class="cesta_container">
+                        <figure class="figure_cesta">
+                            <img src="assets/img/cesta-grande.png" alt="" width="100px">
                         </figure>
-                        <div>
+                        <div class="infos_cesta">
                             <div>
                                 <h3>Cesta grande</h3>
-                                <span>R$ 170,00</span>
+                                <span class="preco_cesta">R$ 170,00</span>
                             </div>
-                            <button>Mostrar itens</button>
+                            <button class="btn_transparente">Mostrar itens</button>
                         </div>
                     </li>
                 </ul>
-            </article>
+            <!-- </article> -->
         </section>
-        <section>
-            <span>ENTREGAS E ATENDIMENTO</span>
+        <section id="contatos">
+            <span class="etiqueta">ENTREGAS E ATENDIMENTO</span>
             <h2>Entregas e contato</h2>
             <p>Veja onde entregamos as cestas de Natal e como falar com a gente.</p>
-            <div>
-                <article>
-                    <div>
-                        <figure>
-                            <img src="" alt="">
+            <div id="cards_contatos_container">
+                <article id="card_entrega">
+                    <div class="titulo_localizacao_container">
+                        <figure class="figure_icon">
+                            <img src="assets/img/localizacao_icon.svg" alt="">
                         </figure>
                         <h3>Onde entregamos</h3>
                     </div>
-                    <div>
-                        <span>CIDADES ATENDIDAS</span>
-                        <ul>
+                    <div class="cidades_atendidas_container">
+                        <span class="etiqueta">CIDADES ATENDIDAS</span>
+                        <ul class="lista_cidades_atendidas">
                             <li>Viamão</li>
                             <li>Porto Alegre</li>
                         </ul>
                     </div>
-                    <div>
-                        <span>Dúvidas sobre a entrega?</span>
-                        <p>Confirme os detalhes pelo WhatsApp.</p>
+                    <div class="duvidas_entrega_container">
+                        <div class="duvidas_entrega_txt">
+                            <span class="duvidas_entrega">Dúvidas sobre a entrega?</span>
+                            <p class="small_p">Confirme os detalhes pelo WhatsApp.</p>
+                        </div>
                         <address>
-                            <a href=""><img src="" alt="">falar no WhatsApp</a>
+                            <a href="https://wa.me/555184986476" target="_blank" class="btn_vermelho"><img src="assets/img/whatsapp_icon.svg" alt="">Falar no WhatsApp</a>
                         </address>
                     </div>
                 </article>
-                <article>
-                    <figure>
-                        <img src="" alt="">
+                <article id="card_instagram">
+                    <figure class="figure_icon">
+                        <img src="assets/img/instagram_icon.svg" alt="">
                     </figure>
-                    <h3>Instagram</h3>
-                    <p>Acompanhe o perfil de quem está por trás das cestas de Natal.</p>
-                    <address>
-                        <a href="">
-                            <div>
-                                <span>PERFIL DO PROPRIETÁRIO</span>
-                                <p>@ideal_cestaspersonalizadas  </p>
-                            </div>
-                            <img src="" alt="">
+                    <h3 style="color: #fff;">Instagram</h3>
+                    <p class="instagram_p">Acompanhe o perfil de quem está por trás das cestas de Natal.</p>
+                        <a href="https://www.instagram.com/ideal_cestaspersonalizadas/" target="_blank" class="link_instagram">
+                            <address class="link_instagram_container">
+                                <span class="etiqueta_instagram">PERFIL DO PROPRIETÁRIO</span>
+                                <p class="nome_instagram">@ideal_cestaspersonalizadas</p>
+                            </address>
+                            <img src="assets/img/Vector.svg" alt="" id="seta_instagram">
                         </a>
-                    </address>
                 </article>
             </div>
         </section>
     </main>
     <footer>
-        <small>© 2026 cestasdenatal.com.br • Todos os direitos reservados</small>
+        <small>© 2026 ideal_cestaspersonalizadas • Todos os direitos reservados</small>
     </footer>
-    <address>
-        <a href="">
-            <img src="" alt="">
+    <address id="btn_whatsapp">
+        <a href="https://wa.me/555184986476" target="_blank">
+            <img src="assets/img/whatsapp.png" alt="">
         </a>
     </address>
 </body>
