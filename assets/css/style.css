@@ -89,6 +89,7 @@ p{
     align-items: center;
     gap: 10px;
     font-style: normal;
+    cursor: pointer;
 }
 
 section{
@@ -385,4 +386,91 @@ footer small{
     position: fixed;
     right: 10px;
     bottom: 10px;
+}
+
+#card_cesta{
+    position: fixed;
+    top: calc(50% - 240px);
+    left: calc(50% - 300px);
+    width: 600px;
+    /* height: 400px; */
+    /* padding: 32px; */
+    background-color: #fff;
+    border-radius: 24px;
+    border: 1px solid #000;
+
+    /* display: none; */
+}
+
+.cabecalho_card_cesta{
+    background-color: #EFF4EF;
+    border-radius: 24px 24px 0 0;
+    padding: 32px;
+    display: flex;
+    height: 150px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cabecalho_card_cesta div{
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.cabecalho_card_cesta figure{
+    background-color: var(--marrom);
+    border-radius: 14px;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.div_itens_cesta{
+    padding: 10px 32px 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+#lista_itens_cesta{
+    list-style-type: none;
+    width: 100%;
+}
+
+.item_cesta{
+    font-family: "Inter", sans-serif;
+    color: #213E33;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 7px 0;
+    border-bottom: 1px solid #E6EBE7;
+}
+
+.item_cesta:last-child{
+    border-bottom: 0;
+}
+
+.numeracao_item_cesta{
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    color: var(--marrom);
+    font-size: 12px;
+    background-color: #EFF4EF;
+    border-radius: 8px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    order: -1;
+}
+
+.card_fechado{
+    display: none;
 }
