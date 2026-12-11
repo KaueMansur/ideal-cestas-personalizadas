@@ -1,47 +1,48 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
-:root{
+:root {
     --marrom: #14543F;
     /* --marrom: #AC4B4C; */
 }
 
-*{
+* {
     margin: 0;
     padding: 0;
     border: 0;
     box-sizing: border-box;
 }
 
-html{
+html {
     scroll-behavior: smooth;
 }
 
-h1{
+h1 {
     font-size: 25px;
     font-weight: bold;
     font-family: "Inter", sans-serif;
     color: var(-marrom);
 }
 
-h2{
-    font-size: 58px;
+h2 {
+    /* font-size: 58px; */
+    font-size: clamp(25px, 58px, 70px);
     font-weight: bold;
     font-family: "Inter", sans-serif;
     color: var(--marrom);
     line-height: 65px;
 }
 
-.red_mark{
+.red_mark {
     color: #CA303A;
 }
 
-nav{
+nav {
     height: 70px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding-inline: 80px;
-    position: fixed;
+    position: sticky;
     top: 0;
     background-color: #fff;
     width: 100%;
@@ -49,34 +50,34 @@ nav{
     border-bottom: 1px solid #e2dede;
 }
 
-nav ul{
+nav ul {
     list-style-type: none;
     display: flex;
     gap: 40px;
 }
 
-nav a{
+nav a {
     text-decoration: none;
     color: #213E33;
     font-family: "Inter", sans-serif;
     font-weight: 500;
 }
 
-.etiqueta{
+.etiqueta {
     color: var(--marrom);
     font-family: "Inter", sans-serif;
     font-size: 13px;
     font-weight: 500;
 }
 
-p{
+p {
     color: #58655F;
     font-size: 21px;
     line-height: 32px;
     font-family: "Inter", sans-serif;
 }
 
-.btn_vermelho{
+.btn_vermelho {
     background-color: #CA303A;
     padding: 18px 28px;
     border-radius: 10px;
@@ -92,31 +93,34 @@ p{
     cursor: pointer;
 }
 
-section{
+section {
     /* height: calc(100vh - 112px); */
-    height: 100vh;
+    /* height: 100vh; */
     padding-top: 50px;
     padding-inline: 80px;
     border-bottom: 8px solid var(--marrom);
 }
 
-#inicio{
+#inicio {
     display: flex;
     align-items: center;
     gap: 120px;
+    height: auto;
+    min-height: calc(100vh - 70px);
+    /* padding-top: 70px; */
 }
 
-#inicio article{
+#inicio article {
     display: flex;
     flex-direction: column;
     gap: 26px;
 }
 
-#banner_container{
+#banner_container {
     align-items: center;
 }
 
-#hero_banner_figure{
+#hero_banner_figure {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -128,17 +132,17 @@ section{
     width: fit-content;
 }
 
-legend{
+legend {
     color: #fff;
     font-family: "Inter", sans-serif;
 }
 
-#hero_banner_figure img{
+#hero_banner_figure img {
     display: block;
     margin: 0 auto;
 }
 
-#cestas{
+#cestas {
     background-color: #EFF4EF;
     display: flex;
     flex-direction: column;
@@ -147,7 +151,7 @@ legend{
     scroll-margin-top: 50px;
 }
 
-#lista_cestas{
+#lista_cestas {
     list-style-type: none;
     display: flex;
     justify-content: center;
@@ -155,8 +159,10 @@ legend{
     gap: 32px;
 }
 
-.cesta_container{
-    width: 550px;
+.cesta_container {
+    /* width: 550px; */
+    width: 40%;
+    min-width: 370px;
     height: 350px;
     background-color: var(--marrom);
     border-radius: 20px 20px 23px 23px;
@@ -168,7 +174,7 @@ legend{
     border: 1px solid #E6EBE7;
 }
 
-.infos_cesta{
+.infos_cesta {
     background-color: #fff;
     height: 120px;
     width: 100%;
@@ -180,7 +186,7 @@ legend{
     position: relative;
 }
 
-.btn_transparente{
+.btn_transparente {
     width: fit-content;
     border: 1px solid #B9CEC2;
     color: var(--marrom);
@@ -194,7 +200,7 @@ legend{
     cursor: pointer;
 }
 
-.figure_cesta{
+.figure_cesta {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -204,51 +210,54 @@ legend{
     border-radius: 50%;
 }
 
-.infos_cesta div{
+.infos_cesta div {
     display: flex;
     justify-content: space-between;
 }
 
-h3{
+h3 {
     color: var(--marrom);
     font-weight: bold;
     font-size: 27px;
     font-family: "Inter", sans-serif;
 }
 
-.preco_cesta{
+.preco_cesta {
     color: var(--marrom);
     font-size: 24px;
     font-family: "Inter", sans-serif;
     font-weight: 500;
+    white-space: nowrap;
 }
 
-#contatos{
+#contatos {
     background-color: #EFF4EF;
     display: flex;
     flex-direction: column;
     gap: 8px;
     scroll-margin-top: 50px;
+    padding-bottom: 50px;
 }
 
-#cards_contatos_container{
+#cards_contatos_container {
     margin-top: 36px;
     display: flex;
     gap: 32px;
 }
 
-#card_entrega{
+#card_entrega {
     background-color: #fff;
     border-radius: 24px;
     height: 340px;
-    width: 752px;
+    /* width: 752px; */
+    width: 90%;
     padding: 32px;
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
-.figure_icon{
+.figure_icon {
     background-color: #EFF4EF;
     border-radius: 12px;
     width: 52px;
@@ -258,13 +267,13 @@ h3{
     align-items: center;
 }
 
-.titulo_localizacao_container{
+.titulo_localizacao_container {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
-.cidades_atendidas_container{
+.cidades_atendidas_container {
     background-color: #EFF4EF;
     border-radius: 12px;
     padding: 20px;
@@ -278,13 +287,13 @@ h3{
     margin-bottom: 10px;
 }
 
-.lista_cidades_atendidas{
+.lista_cidades_atendidas {
     list-style-type: none;
     display: flex;
     gap: 30px;
 }
 
-.lista_cidades_atendidas li{
+.lista_cidades_atendidas li {
     font-family: "Inter", sans-serif;
     color: #e9f0ec;
     background-color: #7e7e7e;
@@ -293,29 +302,30 @@ h3{
     letter-spacing: 1.5px;
 }
 
-.small_p{
+.small_p {
     font-size: 15px;
 }
 
-.duvidas_entrega{
+.duvidas_entrega {
     color: var(--marrom);
     font-weight: 600;
     font-family: "Inter", sans-serif;
 }
 
-.duvidas_entrega_txt{
+.duvidas_entrega_txt {
     display: flex;
     flex-direction: column;
 }
 
-.duvidas_entrega_container{
+.duvidas_entrega_container {
+    width: 100%;
     display: flex;
     justify-content: space-between;
     padding-top: 30px;
     border-top: 1px solid #DCE6DE;
 }
 
-#card_instagram{
+#card_instagram {
     background-color: var(--marrom);
     border-radius: 24px;
     padding: 32px;
@@ -326,49 +336,49 @@ h3{
     /* gap: 5px; */
 }
 
-.instagram_p{
+.instagram_p {
     color: #E0EEE5;
     font-family: "Inter", sans-serif;
     font-size: 18px;
 }
 
-address{
+address {
     height: fit-content;
 }
 
-.link_instagram_container{
+.link_instagram_container {
     background-color: #21634D;
     border-radius: 12px;
     padding: 18px;
 }
 
-.link_instagram{
+.link_instagram {
     text-decoration: none;
     height: 86px;
     position: relative;
 }
 
-.etiqueta_instagram{
+.etiqueta_instagram {
     color: #E0EEE5;
     font-size: 12px;
     font-family: "Inter", sans-serif;
     font-style: normal;
 }
 
-.nome_instagram{
+.nome_instagram {
     color: #fff;
     font-family: "Inter", sans-serif;
     font-size: 18px;
     font-style: normal;
 }
 
-#seta_instagram{
+#seta_instagram {
     position: absolute;
     right: 15px;
-    top: 37px;
+    top: 15px;
 }
 
-footer{
+footer {
     background-color: var(--marrom);
     height: 100px;
     display: flex;
@@ -376,19 +386,19 @@ footer{
     align-items: center;
 }
 
-footer small{
+footer small {
     color: #fff;
     font-family: "Inter", sans-serif;
     font-size: 18px;
 }
 
-#btn_whatsapp{
+#btn_whatsapp {
     position: fixed;
     right: 10px;
     bottom: 10px;
 }
 
-#card_cesta{
+#card_cesta {
     position: fixed;
     top: calc(50% - 240px);
     left: calc(50% - 300px);
@@ -402,7 +412,7 @@ footer small{
     /* display: none; */
 }
 
-.cabecalho_card_cesta{
+.cabecalho_card_cesta {
     background-color: #EFF4EF;
     border-radius: 24px 24px 0 0;
     padding: 32px;
@@ -412,14 +422,14 @@ footer small{
     align-items: center;
 }
 
-.cabecalho_card_cesta div{
+.cabecalho_card_cesta div {
     display: flex;
     height: 100%;
     flex-direction: column;
     justify-content: space-between;
 }
 
-.cabecalho_card_cesta figure{
+.cabecalho_card_cesta figure {
     background-color: var(--marrom);
     border-radius: 14px;
     width: 100px;
@@ -429,7 +439,7 @@ footer small{
     justify-content: center;
 }
 
-.div_itens_cesta{
+.div_itens_cesta {
     padding: 10px 32px 32px;
     display: flex;
     flex-direction: column;
@@ -437,12 +447,12 @@ footer small{
     gap: 20px;
 }
 
-#lista_itens_cesta{
+#lista_itens_cesta {
     list-style-type: none;
     width: 100%;
 }
 
-.item_cesta{
+.item_cesta {
     font-family: "Inter", sans-serif;
     color: #213E33;
     display: flex;
@@ -452,11 +462,11 @@ footer small{
     border-bottom: 1px solid #E6EBE7;
 }
 
-.item_cesta:last-child{
+.item_cesta:last-child {
     border-bottom: 0;
 }
 
-.numeracao_item_cesta{
+.numeracao_item_cesta {
     font-family: "Inter", sans-serif;
     font-weight: 600;
     color: var(--marrom);
@@ -471,6 +481,312 @@ footer small{
     order: -1;
 }
 
-.card_fechado{
+.card_fechado {
     display: none;
+}
+
+
+
+
+
+
+/* RESPONSIVIDADE */
+
+@media screen and (max-width: 1240px) {
+    h2 {
+        font-size: 48px;
+    }
+
+    .btn_entrega_whatsapp{
+        padding: 16px;
+        font-size: 16px;
+        white-space: nowrap;
+    }
+
+    .cabecalho_card_cesta{
+        padding: 20px;
+    }
+
+    .div_itens_cesta{
+        padding: 10px 20px 20px;
+    }
+}
+
+@media screen and (max-width: 1160px) {
+    #inicio {
+        gap: 60px;
+    }
+
+    #hero_banner_figure img {
+        width: 325px;
+        height: 325px;
+    }
+
+    h2 {
+        font-size: 40px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .duvidas_entrega_container{
+        padding: 1px;
+        align-items: center;
+        height: 100%;
+    }
+
+    .small_p{
+        line-height: 20px;
+    }
+}
+
+@media screen and (max-width: 1105px){
+    .cidades_atendidas_container{
+        width: 100%;
+        margin: 0;
+    }
+}
+
+@media screen and (max-width: 1010px){
+    #card_entrega{
+        width: 1400px;
+    }
+
+    .nome_instagram{
+        font-size: 16px;
+    }
+
+    #btn_whatsapp a, #btn_whatsapp img{
+        width: 56px;
+        height: 56px;
+    }
+}
+
+@media screen and (max-width: 975px) {
+    #inicio {
+        gap: 30px;
+    }
+
+    h2 {
+        line-height: 45px;
+    }
+
+    nav {
+        padding: 0 40px;
+    }
+
+    section {
+        padding-inline: 40px;
+        padding-top: 30px;
+        /* height: auto; */
+    }
+}
+
+@media screen and (max-width: 950px){
+    #cards_contatos_container{
+        flex-direction: column;
+    }
+
+    #card_entrega{
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 855px) {
+    #hero_banner_figure img {
+        width: 250px;
+        height: 250px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 25px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    .preco_cesta {
+        font-size: 20px;
+    }
+
+    .figure_cesta img {
+        width: 80px;
+    }
+
+    .cesta_container {
+        min-width: 300px;
+    }
+}
+
+@media screen and (max-width: 766px){
+    #btn_whatsapp a, #btn_whatsapp img{
+        width: 52px;
+        height: 52px;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    #inicio_txt_container {
+        align-items: center;
+        width: 100%;
+        text-align: center;
+    }
+
+    .infos_cesta{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+
+    #card_cesta{
+        width: 80%;
+        left: 10%;
+        min-width: 305px;
+    }
+
+    .infos_cesta div{
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+
+    #inicio {
+        gap: 0;
+    }
+
+    #banner_container,
+    #hero_banner_figure {
+        display: none;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    .preco_cesta {
+        font-size: 16px;
+    }
+
+    .figure_cesta{
+        width: 100px;
+        height: 100px;
+    }
+
+    .figure_cesta img {
+        width: 50px;
+    }
+
+    .cesta_container {
+        min-width: 250px;
+        height: 250px;
+    }
+
+    .btn_transparente{
+        position: static;
+    }
+    
+    #cestas, #contatos{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media screen and (max-width: 650px){
+    section{
+        padding-inline: 20px;
+    }
+}
+
+@media screen and (max-width: 570px){
+    .cesta_container{
+        min-width: 200px;
+    }
+
+    #lista_cestas{
+        gap: 10px;
+    }
+}
+
+@media screen and (max-width: 510px){
+    .duvidas_entrega_container{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 5px;
+    }
+}
+
+@media screen and (max-width: 430px){
+    .cesta_container{
+        min-width: 180px;
+    }
+}
+
+@media screen and (max-width: 400px){
+    #lista_cestas{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cesta_container{
+        width: 100%;
+    }
+
+    .infos_cesta{
+        height: 100px;
+    }
+
+    .infos_cesta div{
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .btn_transparente{
+        position: absolute;
+        right: 10px;
+    }
+
+    #cestas{
+        height: auto;
+        padding-bottom: 50px;
+    }
+
+    .cabecalho_card_cesta figure{
+        width: 80px;
+        height: 80px;
+    }
+}
+
+@media screen and (max-width: 380px){
+    #card_entrega{
+        height: 380px;
+    }
+}
+
+@media screen and (max-width: 370px) {
+    h2 {
+        line-height: 35px;
+    }
+
+    section {
+        padding-inline: 20px;
+    }
+
+    .lista_cidades_atendidas{
+        gap: 10px;
+    }
+
+    .cidades_atendidas_container{
+        padding: 10px;
+    }
 }

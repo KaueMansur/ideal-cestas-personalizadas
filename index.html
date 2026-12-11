@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,26 +8,29 @@
     <link rel="stylesheet" href="assets/css/style.css">
     <title>Ideal cestas personalizadas</title>
 </head>
+
 <body>
+    <nav>
+        <h1>Cestas de natal</h1>
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#cestas">Cestas</a></li>
+            <li><a href="#contatos">Contatos</a></li>
+        </ul>
+    </nav>
     <header>
-        <nav>
-            <h1>Cestas de natal</h1>
-            <ul>
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#cestas">Cestas</a></li>
-                <li><a href="#contatos">Contatos</a></li>
-            </ul>
-        </nav>
         <section id="inicio">
-            <article>
+            <article id="inicio_txt_container">
                 <span class="etiqueta">NATAL É TEMPO DE PRESENTEAR</span>
                 <h2>O presente de <span class="red_mark">Natal ideal</span>, já montado e embalado para você</h2>
-                <p>Evite a correria de fim de ano. Cestas recheadas com itens tradicionais de Natal, prontas para surpreender amigos e familiares.</p>
+                <p>Evite a correria de fim de ano. Cestas recheadas com itens tradicionais de Natal, prontas para
+                    surpreender amigos e familiares.</p>
                 <a href="#cestas" class="btn_vermelho">Conhecer as cestas</a>
             </article>
             <article id="banner_container">
                 <figure id="hero_banner_figure">
-                    <img src="assets/img/logo_ideal 1.png" alt="" width="375px" height="375px" style="border-radius: 50%; object-fit: cover;">
+                    <img src="assets/img/hero_banner.png" alt="" width="375px" height="375px"
+                        style="border-radius: 50%; object-fit: cover;">
                     <legend>Prontas para surpreender.</legend>
                 </figure>
             </article>
@@ -38,34 +42,34 @@
             <h2>Escolha sua cesta</h2>
             <p>Conheça os dois tamanhos e veja o que vem em cada cesta.</p>
             <!-- <article> -->
-                <ul id="lista_cestas">
-                    <li class="cesta_container">
-                        <figure class="figure_cesta">
-                            <img src="assets/img/cesta-pequena.png" alt="" width="100px">
-                        </figure>
-                        <div class="infos_cesta">
-                            <div>
-                                <h3>Cesta pequena</h3>
-                                <span class="preco_cesta">R$ 80,00</span>
-                            </div>
-                            <button class="btn_transparente btn_abrir_card" id="btn_cesta_0">Mostrar itens</button>
+            <ul id="lista_cestas">
+                <li class="cesta_container">
+                    <figure class="figure_cesta">
+                        <img src="assets/img/cesta-pequena.png" alt="" width="100px">
+                    </figure>
+                    <div class="infos_cesta">
+                        <div>
+                            <h3>Cesta pequena</h3>
+                            <span class="preco_cesta">R$ 80,00</span>
                         </div>
-                    </li>
-                    <li class="cesta_container">
-                        <figure class="figure_cesta">
-                            <img src="assets/img/cesta-grande.png" alt="" width="100px">
-                        </figure>
-                        <div class="infos_cesta">
-                            <div>
-                                <h3>Cesta grande</h3>
-                                <span class="preco_cesta">R$ 170,00</span>
-                            </div>
-                            <button class="btn_transparente btn_abrir_card" id="btn_cesta_1">Mostrar itens</button>
+                        <button class="btn_transparente btn_abrir_card" id="btn_cesta_0">Mostrar itens</button>
+                    </div>
+                </li>
+                <li class="cesta_container">
+                    <figure class="figure_cesta">
+                        <img src="assets/img/cesta-grande.png" alt="" width="100px">
+                    </figure>
+                    <div class="infos_cesta">
+                        <div>
+                            <h3>Cesta grande</h3>
+                            <span class="preco_cesta">R$ 170,00</span>
                         </div>
-                    </li>
-                </ul>
+                        <button class="btn_transparente btn_abrir_card" id="btn_cesta_1">Mostrar itens</button>
+                    </div>
+                </li>
+            </ul>
             <!-- </article> -->
-             <article id="card_cesta" class="card_fechado">
+            <article id="card_cesta" class="card_fechado">
                 <div class="cabecalho_card_cesta">
                     <div>
                         <span class="etiqueta">ITENS DA CESTA</span>
@@ -87,7 +91,7 @@
                     </ul>
                     <button class="btn_vermelho" id="btn_fechar_card">Fechar</button>
                 </div>
-             </article>
+            </article>
         </section>
         <section id="contatos">
             <span class="etiqueta">ENTREGAS E ATENDIMENTO</span>
@@ -114,7 +118,8 @@
                             <p class="small_p">Confirme os detalhes pelo WhatsApp.</p>
                         </div>
                         <address>
-                            <a href="https://wa.me/555184986476" target="_blank" class="btn_vermelho"><img src="assets/img/whatsapp_icon.svg" alt="">Falar no WhatsApp</a>
+                            <a href="https://wa.me/555184986476" target="_blank" class="btn_vermelho btn_entrega_whatsapp"><img
+                                    src="assets/img/whatsapp_icon.svg" alt="">Falar no WhatsApp</a>
                         </address>
                     </div>
                 </article>
@@ -124,13 +129,14 @@
                     </figure>
                     <h3 style="color: #fff;">Instagram</h3>
                     <p class="instagram_p">Acompanhe o perfil de quem está por trás das cestas de Natal.</p>
-                        <a href="https://www.instagram.com/ideal_cestaspersonalizadas/" target="_blank" class="link_instagram">
-                            <address class="link_instagram_container">
-                                <span class="etiqueta_instagram">PERFIL DO PROPRIETÁRIO</span>
-                                <p class="nome_instagram">@ideal_cestaspersonalizadas</p>
-                            </address>
-                            <img src="assets/img/Vector.svg" alt="" id="seta_instagram">
-                        </a>
+                    <a href="https://www.instagram.com/ideal_cestaspersonalizadas/" target="_blank"
+                        class="link_instagram">
+                        <address class="link_instagram_container">
+                            <span class="etiqueta_instagram">PERFIL DO PROPRIETÁRIO</span>
+                            <p class="nome_instagram">@ideal_cestaspersonalizadas</p>
+                        </address>
+                        <img src="assets/img/Vector.svg" alt="" id="seta_instagram">
+                    </a>
                 </article>
             </div>
         </section>
@@ -143,6 +149,7 @@
             <img src="assets/img/whatsapp.png" alt="">
         </a>
     </address>
-    <script src="assets/js/script.js"></script>
+                <script src="assets/js/script.js"></script>
 </body>
+
 </html>
