@@ -108,6 +108,7 @@ section {
     height: auto;
     min-height: calc(100vh - 70px);
     /* padding-top: 70px; */
+    scroll-margin-top: 70px;
 }
 
 #inicio article {
@@ -147,8 +148,9 @@ legend {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    height: calc(100vh - 50px);
+    /* height: calc(100vh - 50px); */
     scroll-margin-top: 50px;
+    padding-bottom: 50px;
 }
 
 #lista_cestas {
@@ -249,7 +251,6 @@ h3 {
     background-color: #fff;
     border-radius: 24px;
     height: 340px;
-    /* width: 752px; */
     width: 90%;
     padding: 32px;
     display: flex;
@@ -295,8 +296,8 @@ h3 {
 
 .lista_cidades_atendidas li {
     font-family: "Inter", sans-serif;
-    color: #e9f0ec;
-    background-color: #7e7e7e;
+    color: #615d5d;
+    background-color: #fff;
     padding: 5px;
     border-radius: 3px;
     letter-spacing: 1.5px;
@@ -403,13 +404,9 @@ footer small {
     top: calc(50% - 240px);
     left: calc(50% - 300px);
     width: 600px;
-    /* height: 400px; */
-    /* padding: 32px; */
     background-color: #fff;
     border-radius: 24px;
     border: 1px solid #000;
-
-    /* display: none; */
 }
 
 .cabecalho_card_cesta {
@@ -487,6 +484,92 @@ footer small {
 
 
 
+
+
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+}
+
+nav h1 {
+  font-size: 1.3rem;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  width: 26px;
+  height: 3px;
+  background: #383737;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+nav ul {
+  display: none;
+  list-style: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: var(--marrom);
+}
+
+nav a {
+  display: block;
+  padding: 14px 24px;
+  color: #fff;
+  text-decoration: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.menu-toggle:checked ~ ul {
+  display: block;
+}
+
+.menu-toggle:checked + .hamburger span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.menu-toggle:checked + .hamburger span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle:checked + .hamburger span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+@media (min-width: 768px) {
+  .hamburger {
+    display: none;
+  }
+
+  nav ul {
+    display: flex;
+    gap: 16px;
+    position: static;
+    width: auto;
+    background: transparent;
+  }
+
+  nav a {
+    padding: 8px 12px;
+    border-top: none;
+    color: #213E33;
+  }
+}
 
 
 

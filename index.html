@@ -5,19 +5,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="shortcut icon" href="assets/img/logo_ideal.png" type="image/x-icon">
+    <meta name="description" content="Surpreenda neste Natal com cestas montadas à mão, com seleção especial de produtos e embalagem única. Escolha seu modelo e encomende pelo WhatsApp!
+">
+    <meta name="author" content="Kauê Mansur Dev">
     <link rel="stylesheet" href="assets/css/style.css">
-    <title>Ideal cestas personalizadas</title>
+    <title>Cestas de Natal Personalizadas | Modelos Prontos e Únicos</title>
 </head>
 
 <body>
     <nav>
-        <h1>Cestas de natal</h1>
+        <!-- <h1>Cestas de natal</h1> -->
+        <img src="assets/img/logo ideal.svg" width="100px" alt="">
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+        <label for="menu-toggle" class="hamburger" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
         <ul>
             <li><a href="#inicio">Início</a></li>
             <li><a href="#cestas">Cestas</a></li>
             <li><a href="#contatos">Contatos</a></li>
         </ul>
     </nav>
+
     <header>
         <section id="inicio">
             <article id="inicio_txt_container">
@@ -29,7 +42,7 @@
             </article>
             <article id="banner_container">
                 <figure id="hero_banner_figure">
-                    <img src="assets/img/hero_banner.png" alt="" width="375px" height="375px"
+                    <img src="assets/img/hero_banner.png" alt="imagem ilustrativa de uma cesta de natal" width="375px" height="375px"
                         style="border-radius: 50%; object-fit: cover;">
                     <legend>Prontas para surpreender.</legend>
                 </figure>
@@ -45,7 +58,7 @@
             <ul id="lista_cestas">
                 <li class="cesta_container">
                     <figure class="figure_cesta">
-                        <img src="assets/img/cesta-pequena.png" alt="" width="100px">
+                        <img src="assets/img/cesta-pequena.png" alt="Foto da cesta de natal pequena" width="100px">
                     </figure>
                     <div class="infos_cesta">
                         <div>
@@ -57,7 +70,7 @@
                 </li>
                 <li class="cesta_container">
                     <figure class="figure_cesta">
-                        <img src="assets/img/cesta-grande.png" alt="" width="100px">
+                        <img src="assets/img/cesta-grande.png" alt="Foto da cesta de natal grande" width="100px">
                     </figure>
                     <div class="infos_cesta">
                         <div>
@@ -73,22 +86,15 @@
                 <div class="cabecalho_card_cesta">
                     <div>
                         <span class="etiqueta">ITENS DA CESTA</span>
-                        <h3 id="nome_cesta_card">Cesta pequena</h3>
+                        <h3 id="nome_cesta_card"></h3>
                         <p>Lista de itens da cesta</p>
                     </div>
                     <figure>
-                        <img src="assets/img/cesta-pequena.png" alt="" id="imagem_cesta_card" width="45px">
+                        <img src="assets/img/cesta-pequena.png" alt="Foto da cesta de natal selecionada" id="imagem_cesta_card" width="45px">
                     </figure>
                 </div>
                 <div class="div_itens_cesta">
-                    <ul id="lista_itens_cesta">
-                        <!-- <li class="item_cesta"><span class="numeracao_item_cesta">01</span> Pão de mel</li>
-                        <li class="item_cesta"><span class="numeracao_item_cesta">02</span>Caixa ferreiro</li>
-                        <li class="item_cesta"><span class="numeracao_item_cesta">03</span>Mini panetone</li>
-                        <li class="item_cesta"><span class="numeracao_item_cesta">04</span>Biscoito</li>
-                        <li class="item_cesta"><span class="numeracao_item_cesta">05</span>Batata</li>
-                        <li class="item_cesta"><span class="numeracao_item_cesta">06</span>Espumante</li> -->
-                    </ul>
+                    <ul id="lista_itens_cesta"></ul>
                     <button class="btn_vermelho" id="btn_fechar_card">Fechar</button>
                 </div>
             </article>
@@ -101,7 +107,7 @@
                 <article id="card_entrega">
                     <div class="titulo_localizacao_container">
                         <figure class="figure_icon">
-                            <img src="assets/img/localizacao_icon.svg" alt="">
+                            <img src="assets/img/localizacao_icon.svg" alt="Ícone de localização">
                         </figure>
                         <h3>Onde entregamos</h3>
                     </div>
@@ -118,14 +124,15 @@
                             <p class="small_p">Confirme os detalhes pelo WhatsApp.</p>
                         </div>
                         <address>
-                            <a href="https://wa.me/555184986476" target="_blank" class="btn_vermelho btn_entrega_whatsapp"><img
-                                    src="assets/img/whatsapp_icon.svg" alt="">Falar no WhatsApp</a>
+                            <a href="https://wa.me/555184986476" target="_blank"
+                                class="btn_vermelho btn_entrega_whatsapp"><img src="assets/img/whatsapp_icon.svg"
+                                    alt="">Falar no WhatsApp</a>
                         </address>
                     </div>
                 </article>
                 <article id="card_instagram">
                     <figure class="figure_icon">
-                        <img src="assets/img/instagram_icon.svg" alt="">
+                        <img src="assets/img/instagram_icon.svg" alt="Ícone do Instagram">
                     </figure>
                     <h3 style="color: #fff;">Instagram</h3>
                     <p class="instagram_p">Acompanhe o perfil de quem está por trás das cestas de Natal.</p>
@@ -146,10 +153,10 @@
     </footer>
     <address id="btn_whatsapp">
         <a href="https://wa.me/555184986476" target="_blank">
-            <img src="assets/img/whatsapp.png" alt="">
+            <img src="assets/img/whatsapp.png" alt="Ícone do Whatsapp">
         </a>
     </address>
-                <script src="assets/js/script.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
 
 </html>
